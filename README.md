@@ -51,6 +51,42 @@ Human Review
 ```
 
 ---
+## Agentic Architecture
+
+The application uses a LangGraph-orchestrated multi-agent workflow. Each agent
+has a narrow responsibility and exchanges validated Pydantic objects through a
+shared review state.
+
+| Agent / Stage | Responsibility |
+|---|---|
+| Extraction Agent | Extracts deal terms and supporting evidence from the uploaded agreement |
+| Compliance Agent | Maps extracted terms to applicable policy rules |
+| Policy Engine | Performs deterministic numerical and required-field checks |
+| Risk Agent | Converts policy findings into structured financial and documentation risks |
+| Verification Agent | Checks missing fields, unsupported claims, contradictions and evidence coverage |
+| Summary Agent | Produces the final review memorandum using verified findings |
+| Orchestrator | Controls execution order, retries, escalation and completion status |
+
+The current implementation uses in-process agent coordination rather than
+separately deployed agents or a formal A2A protocol.
+
+---
+## Current Scope
+
+This submission implements a focused commercial-loan review workflow with:
+
+- PDF and TXT document intake
+- prompt-injection and file-validation guardrails
+- hybrid deterministic and LLM-based term extraction
+- five illustrative lending-policy rules
+- evidence-backed compliance findings
+- verification and human-review escalation
+- SQLite monitoring and audit records
+- synthetic and annotated public-document evaluation
+
+The project is a local proof of concept and decision-support tool. It does not
+provide authentication, encrypted document storage, formal A2A communication,
+cloud deployment or automated loan approval.
 
 ## Tech Stack
 
@@ -97,6 +133,41 @@ Metrics reported include:
 - Risk Recall
 - Evidence Coverage
 - Escalation Accuracy
+
+---
+## Evaluation Results
+
+The system was evaluated on five synthetic cases and one manually annotated
+public SEC credit agreement.
+
+### Public agreement
+
+| Metric | Result |
+|---|---:|
+| Extraction accuracy | 83.3% |
+| Compliance accuracy | 100.0% |
+| Evidence coverage | 100.0% |
+| Workflow completion | Passed |
+| Escalation accuracy | Passed |
+| Risk precision / recall | Not scored; no labelled or generated risks |
+
+The public evaluation correctly extracted five of six annotated fields:
+borrower, administrative agent, currencies, facility type and agreement date.
+The interest-rate structure was not extracted.
+
+The review was correctly escalated because important financial terms were
+missing from the selected agreement excerpt.
+
+---
+## Limitations
+
+- The lending policies are illustrative and do not represent a real bank.
+- The public evaluation currently covers one agreement and six annotated fields.
+- Local inference with Qwen2.5:7B can be slow on dense legal documents.
+- Deterministic patterns currently support common agreement wording and may need
+  adaptation for other document structures.
+- Prompt-injection detection is heuristic.
+- The application is intended for decision support, not automated lending decisions.
 
 ---
 
