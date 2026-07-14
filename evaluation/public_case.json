@@ -1,0 +1,23 @@
+{
+  "id": "factset_public_credit_agreement",
+  "dataset_type": "public_annotated",
+  "expected_fields": {
+    "borrower_name": "FACTSET RESEARCH SYSTEMS INC.",
+    "lender_name": "PNC BANK, NATIONAL ASSOCIATION",
+    "currency": "USD, EUR, GBP",
+    "facility_type": "Revolving Facility and Term Facility",
+    "agreement_date": "2025-04-08",
+    "interest_rate": {
+      "rate_type": "SOFR"
+    }
+  },
+  "expected_compliance": {
+    "LTV-001": "UNEVALUABLE",
+    "DSCR-001": "UNEVALUABLE",
+    "COL-001": "UNEVALUABLE",
+    "MAT-001": "FAIL",
+    "LAW-001": "UNEVALUABLE"
+  },
+  "expected_risks": [],
+  "expected_escalation": true
+}

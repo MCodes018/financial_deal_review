@@ -1,0 +1,17 @@
+Borrower: Compliant Industries LLC
+Lender: Example Local Bank
+Loan Amount: USD 4000000
+Currency: USD
+Facility Type: Secured term loan
+Loan Purpose: Equipment acquisition
+Interest Rate: Fixed 5.90 percent
+Maturity Date: 2030-01-01
+Collateral: Fictional equipment
+Guarantors: Compliant Holdings LLC
+Governing Law: Delaware
+Repayment Frequency: Monthly
+LTV: 0.60
+DSCR: 1.40
+Financial Covenants: Maintain quarterly DSCR above 1.25
+Reporting Requirements: Quarterly statements
+Events of Default: Non-payment and insolvency

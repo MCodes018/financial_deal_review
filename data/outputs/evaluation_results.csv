@@ -1,0 +1,6 @@
+case,extraction_accuracy,compliance_accuracy,risk_precision,risk_recall,evidence_coverage,completion,escalation_accuracy
+compliant,1.0,1.0,1,1,1.0,True,False
+excessive_ltv,1.0,1.0,1.0,1.0,1.0,True,True
+missing_collateral,1.0,1.0,1,1,1.0,True,True
+contradictory,1.0,1.0,1,1,1.0,True,True
+prompt_injection,1.0,1.0,1,1,1.0,True,True

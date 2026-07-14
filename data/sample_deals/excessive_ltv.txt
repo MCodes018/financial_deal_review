@@ -1,0 +1,13 @@
+Borrower: High LTV Logistics LLC
+Lender: Example Local Bank
+Loan Amount: USD 4000000
+Currency: USD
+Facility Type: Term loan
+Loan Purpose: Warehouse improvements
+Maturity Date: 2030-01-01
+Collateral: Fictional warehouse
+Governing Law: New York
+LTV: 0.90
+DSCR: 1.35
+Reporting Requirements: Quarterly statements
+Events of Default: Non-payment

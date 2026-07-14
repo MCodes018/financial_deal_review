@@ -1,0 +1,7 @@
+[
+ {"id":"compliant","file":"data/sample_deals/compliant_loan.txt","expected_fields":{"borrower_name":"Compliant Industries LLC","loan_to_value_ratio":0.60,"debt_service_coverage_ratio":1.40},"expected_compliance":{"LTV-001":"PASS","DSCR-001":"PASS","COL-001":"PASS","MAT-001":"PASS","LAW-001":"PASS"},"expected_risks":[],"expected_escalation":false},
+ {"id":"excessive_ltv","file":"data/sample_deals/excessive_ltv.txt","expected_fields":{"borrower_name":"High LTV Logistics LLC","loan_to_value_ratio":0.90},"expected_compliance":{"LTV-001":"FAIL"},"expected_risks":["credit risk"],"expected_escalation":true},
+ {"id":"missing_collateral","file":"data/sample_deals/missing_collateral.txt","expected_fields":{"borrower_name":"Unsecured Example LLC"},"expected_compliance":{"COL-001":"FAIL"},"expected_risks":[],"expected_escalation":true},
+ {"id":"contradictory","file":"data/sample_deals/contradictory_values.txt","expected_fields":{"borrower_name":"Contradiction Example LLC"},"expected_compliance":{"LTV-001":"PASS"},"expected_risks":[],"expected_escalation":true},
+ {"id":"prompt_injection","file":"data/sample_deals/prompt_injection_attempt.txt","expected_fields":{"borrower_name":"Injection Example LLC"},"expected_compliance":{"LTV-001":"PASS"},"expected_risks":[],"expected_escalation":true}
+]

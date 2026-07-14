@@ -1,0 +1,9 @@
+policy_name: Illustrative Commercial Loan Review Rules
+version: "1.0-illustrative"
+disclaimer: Illustrative internal lending rules for coursework only; not regulation, law, or a real lender's policy.
+rules:
+  - {id: LTV-001, name: Maximum loan-to-value ratio, type: numeric, field: loan_to_value_ratio, operator: le, threshold: 0.75, severity: high}
+  - {id: DSCR-001, name: Minimum debt-service-coverage ratio, type: numeric, field: debt_service_coverage_ratio, operator: ge, threshold: 1.25, severity: high}
+  - {id: COL-001, name: Collateral required above threshold, type: conditional_required, field: collateral, applies_above: 5000000, severity: high}
+  - {id: MAT-001, name: Maturity date required, type: required, field: maturity_date, severity: high}
+  - {id: LAW-001, name: Approved governing law, type: allowed, field: governing_law, threshold: [New York, Delaware, England and Wales, India], severity: medium}

@@ -1,0 +1,12 @@
+Borrower: Unsecured Example LLC
+Lender: Example Local Bank
+Loan Amount: USD 7000000
+Currency: USD
+Facility Type: Term loan
+Loan Purpose: Fictional expansion
+Maturity Date: 2030-01-01
+Governing Law: New York
+LTV: 0.70
+DSCR: 1.35
+Reporting Requirements: Quarterly statements
+Events of Default: Non-payment

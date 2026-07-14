@@ -1,0 +1,83 @@
+{
+  "case": "factset_public_credit_agreement",
+  "dataset_type": "public_annotated",
+  "filename": "factsetcreditagreement20.pdf",
+  "model": "qwen2.5:7b",
+  "metrics": {
+    "extraction_accuracy": 0.8333333333333334,
+    "compliance_accuracy": 1.0,
+    "risk_precision": null,
+    "risk_recall": null,
+    "evidence_coverage": 1.0,
+    "completion": true,
+    "escalation_accuracy": true
+  },
+  "field_results": {
+    "borrower_name": {
+      "expected": "FACTSET RESEARCH SYSTEMS INC.",
+      "actual": "factset research systems inc.",
+      "correct": true
+    },
+    "lender_name": {
+      "expected": "PNC BANK, NATIONAL ASSOCIATION",
+      "actual": "pnc bank, national association",
+      "correct": true
+    },
+    "currency": {
+      "expected": "USD, EUR, GBP",
+      "actual": "usd, eur, gbp",
+      "correct": true
+    },
+    "facility_type": {
+      "expected": "Revolving Facility and Term Facility",
+      "actual": "revolving facility and term facility",
+      "correct": true
+    },
+    "agreement_date": {
+      "expected": "2025-04-08",
+      "actual": "2025-04-08",
+      "correct": true
+    },
+    "interest_rate": {
+      "expected": {
+        "rate_type": "SOFR"
+      },
+      "actual": null,
+      "correct": false
+    }
+  },
+  "compliance_results": {
+    "LTV-001": {
+      "expected": "UNEVALUABLE",
+      "actual": "UNEVALUABLE",
+      "correct": true
+    },
+    "DSCR-001": {
+      "expected": "UNEVALUABLE",
+      "actual": "UNEVALUABLE",
+      "correct": true
+    },
+    "COL-001": {
+      "expected": "UNEVALUABLE",
+      "actual": "UNEVALUABLE",
+      "correct": true
+    },
+    "MAT-001": {
+      "expected": "FAIL",
+      "actual": "FAIL",
+      "correct": true
+    },
+    "LAW-001": {
+      "expected": "UNEVALUABLE",
+      "actual": "UNEVALUABLE",
+      "correct": true
+    }
+  },
+  "actual_risks": [],
+  "expected_risks": [],
+  "human_review_required": true,
+  "escalation_reasons": [
+    "high-severity policy failure",
+    "verification failed"
+  ]
+}
